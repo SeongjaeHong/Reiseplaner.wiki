@@ -1,10 +1,10 @@
-# Do not try cookie storage in the CSR app.
+# Do not try to use the cookie storage in the CSR app.
 Link: [https://supabase.com/docs/guides/auth/sessions/pkce-flow](https://supabase.com/docs/guides/auth/sessions/pkce-flow)
 
 If you don't use OAuth sign-in such as Google OAuth, you can use cookie storage.<br />
 Otherwise, you should use only local storage.
 
-If you try to sign-in with google OAuth when you use cookie storage,<br />
+If you try to sign-in with google OAuth when you use the cookie storage,<br />
 you will get this error: `both auth code and code verifier should be non-empty`
 
 This code below uses a cookie storage to keep the cookie only until the browser is closed, but it breaks OAuth sign-in.<br />
