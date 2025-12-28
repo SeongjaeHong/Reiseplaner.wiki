@@ -1,4 +1,4 @@
-# Do not try cookie storage
+# Do not try cookie storage in the CSR app.
 Link: [https://supabase.com/docs/guides/auth/sessions/pkce-flow](https://supabase.com/docs/guides/auth/sessions/pkce-flow)
 
 If you don't use OAuth sign-in such as Google OAuth, you can use cookie storage.<br />
